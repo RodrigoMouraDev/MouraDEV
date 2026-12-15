@@ -4,602 +4,453 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Identidade visual Tito</title>
-<meta name="claude:search" content="Manual de identidade visual da marca infantil TITO, para um bebê que vai nascer: conceito, paleta de cores, tipografia, cinco versões de logotipo, padrões gráficos, ícones, texturas, molduras, estampas e aplicações como etiquetas, bordado, convite de chá de bebê e enfeite de maternidade. Logotipo em minúsculas arredondadas, estilo moderno e minimalista em azul acinzentado, areia, linho, sálvia e caramelo. Também chamado de brand book, guia de marca ou brandbook infantil.">
+<meta name="claude:search" content="Manual de identidade visual infantil do Tito, um bebê que vai nascer, com mascote chihuahua fofo, nome em letra manuscrita e paleta pastel de creme, sálvia, azul bebê, areia e amarelo manteiga. Mostra logotipos, expressões do mascote, sol, nuvem e estrelas com carinha, estampas e aplicações como caixa de maternidade, tags de lembrancinha, sacola, adesivos, convite de chá de bebê e enfeite de porta. Também chamado de brand book, kit de identidade ou papelaria de bebê.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light dark;
---fj:#3F5664;--ne:#7D93A1;--ar:#E3D5BE;--li:#F7F3EC;--sa:#A3B19B;--ca:#B58863;
---bg:light-dark(#F7F3EC,#182128);--ink:light-dark(#22313A,#EEE8DE);--soft:light-dark(#5C6B73,#AEB7BB);
---panel:light-dark(#FFFFFF,#202C34);--line:light-dark(#E2DACB,#2F3D46);--hero:light-dark(#3F5664,#22313B);--dot:#B58863}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+:root{color-scheme:light;--cr:#FBF6EC;--ink:#4A3D37;--soft:#7D6E66;--ln:#6B574D;--sa:#A9C1AE;--sa2:#DDE8DF;--be:#E9DCC9;--ro:#B9CDDD;--ro2:#E6EEF4;--am:#F5E1A4;--ca:#D4A373;--wh:#FFFDF8}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:24px}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Nunito,"Avenir Next","Varela Round",system-ui,sans-serif;overflow-x:clip}
-svg{display:block}img{max-width:100%}
-.band{padding-block:clamp(40px,6vw,88px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
-.in{max-width:1240px;margin:0 auto}
-h1,h2,h3{font-weight:700;line-height:1.05;margin:0}
-h2{font-size:clamp(32px,4.4vw,48px);font-weight:700;letter-spacing:-.01em;max-width:22ch}
-h3{font-size:20px;margin-bottom:6px}
+body{margin:0;background:var(--cr);color:var(--ink);font:17px/1.6 Nunito,"Varela Round",system-ui,sans-serif;overflow-x:clip}
+svg{display:block}
+.band{padding-block:clamp(40px,6vw,88px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px));position:relative}
+.in{max-width:1240px;margin:0 auto;position:relative}
+h1,h2,h3{font-weight:800;line-height:1.08;margin:0}
+h2{font-size:clamp(30px,4.2vw,46px);max-width:22ch}
+h3{font-size:19px;margin-bottom:4px}
 p{margin:0 0 14px;max-width:64ch}
-.lead{font-size:clamp(18px,1.6vw,21px);color:var(--soft);margin-top:18px}
-.sm{font-size:14px;color:var(--soft)}
-.grid{display:grid;gap:clamp(14px,2vw,24px);margin-top:clamp(28px,4vw,48px)}
-.g2{grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr))}
+.lead{font-size:clamp(18px,1.6vw,20px);color:var(--soft);margin-top:16px}
+.sm{font-size:14.5px;color:var(--soft);margin:0}
+.grid{display:grid;gap:clamp(14px,2vw,22px);margin-top:clamp(26px,4vw,44px)}
+.g2{grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr))}
 .g3{grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr))}
-.g4{grid-template-columns:repeat(auto-fit,minmax(min(100%,160px),1fr))}
-.card{background:var(--panel);border-radius:28px;padding:clamp(18px,2.4vw,28px);display:flex;flex-direction:column;gap:12px}
-.stage{border-radius:16px;display:grid;place-items:center;aspect-ratio:4/3;padding:12%}
+.g4{grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr))}
+.card{background:var(--wh);border-radius:30px;padding:clamp(16px,2.2vw,24px);display:flex;flex-direction:column;gap:10px;box-shadow:0 1px 0 rgba(107,87,77,.06),0 10px 30px -18px rgba(107,87,77,.35)}
+.stage{border-radius:22px;display:grid;place-items:center;aspect-ratio:4/3;padding:10%}
 .stage svg{width:100%;height:100%}
+.sage{background:var(--sa2)}.rose{background:var(--ro2)}.sand{background:#F4ECDF}
 
-/* nav */
-nav{background:var(--hero);color:var(--li);padding:14px max(5vw,16px)}
+nav{padding:14px max(5vw,16px);background:var(--cr)}
 nav .in{display:flex;gap:22px;align-items:center;overflow-x:auto}
-nav a{color:inherit;text-decoration:none;font-size:15px;opacity:.85;flex:none;padding:10px 0}
-nav a:hover,nav a:focus-visible{opacity:1;text-decoration:underline;text-underline-offset:6px}
-nav svg{width:30px;height:36px;flex:none;color:var(--li)}
+nav a{color:var(--ink);text-decoration:none;font-size:15px;font-weight:700;flex:none;padding:10px 0}
+nav a:hover,nav a:focus-visible{text-decoration:underline;text-decoration-color:var(--ca);text-underline-offset:6px;text-decoration-thickness:2px}
+nav svg{width:92px;height:46px;flex:none;color:var(--ln)}
 
-/* hero */
-.hero{background:var(--hero);color:var(--li);padding-top:clamp(24px,4vw,56px)}
-.hero .in{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:end}
-.hero .mark{color:var(--li);width:100%;max-width:620px}
-.hero .copy p{color:#D7DEE1}
-.hero h1{font-size:clamp(34px,4.6vw,50px);font-weight:700;max-width:16ch}
-.kw{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
-.kw span{border:1px solid rgba(247,243,236,.35);border-radius:99px;padding:6px 14px;font-size:15px}
-.arches{height:clamp(70px,10vw,130px);margin-top:clamp(36px,5vw,64px);background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='80'%3E%3Cg fill='none' stroke-width='10'%3E%3Cpath d='M15 80a65 65 0 0 1 130 0' stroke='%23A3B19B'/%3E%3Cpath d='M35 80a45 45 0 0 1 90 0' stroke='%23E3D5BE'/%3E%3Cpath d='M55 80a25 25 0 0 1 50 0' stroke='%23B58863'/%3E%3C/g%3E%3C/svg%3E") bottom left/auto 100% repeat-x}
+.hero{padding-top:clamp(10px,3vw,30px);overflow:hidden}
+.hero .in{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(20px,4vw,60px);align-items:center}
+.hero .art{position:relative;aspect-ratio:1/1;max-width:560px;width:100%;justify-self:center}
+.hero .art svg{position:absolute}
+.hero h1{font-size:clamp(34px,4.6vw,52px);max-width:15ch}
+.kw{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+.kw span{background:var(--wh);border-radius:99px;padding:6px 16px;font-size:15px;font-weight:700}
+.kw span:nth-child(5n+1){background:var(--sa2)}.kw span:nth-child(5n+2){background:var(--ro2)}.kw span:nth-child(5n+3){background:#FBF0CF}.kw span:nth-child(5n+4){background:#F4ECDF}
 @media(max-width:820px){.hero .in{grid-template-columns:1fr}}
 
-/* conceito */
 .manifest{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,80px);align-items:start}
 @media(max-width:820px){.manifest{grid-template-columns:1fr}}
-.pillars{display:grid;gap:0}
-.pillars div{display:grid;grid-template-columns:120px minmax(0,1fr);gap:16px;padding:16px 0;border-top:1px solid var(--line)}
-.pillars b{font-weight:500}
-.pillars span{color:var(--soft)}
+.pillars div{display:grid;grid-template-columns:120px minmax(0,1fr);gap:16px;padding:14px 0;border-top:2px dotted #E2D5C4}
+.pillars b{font-weight:800}.pillars span{color:var(--soft)}
 
-/* cores */
-.sage{background:light-dark(#E7EBE2,#1D2925)}
-.sw{border-radius:22px;overflow:hidden;background:var(--panel);display:flex;flex-direction:column}
+.faces{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,170px),1fr));gap:16px;margin-top:28px}
+.faces figure{margin:0;background:var(--wh);border-radius:26px;padding:18px;text-align:center}
+.faces svg{width:100%;aspect-ratio:200/180}
+figcaption{font-size:15px;color:var(--soft);margin-top:8px}
+figcaption b{color:var(--ink);font-weight:800;display:block}
+
+.sw{border-radius:26px;overflow:hidden;background:var(--wh);display:flex;flex-direction:column}
 .sw i{display:block;aspect-ratio:5/4}
-.sw div{padding:16px 18px 20px}
-.sw b{font-weight:500;font-size:19px}
+.sw div{padding:14px 16px 18px}
+.sw b{font-weight:800;font-size:18px}
 .sw code{font:14px/1.5 Nunito,sans-serif;color:var(--soft);display:block}
-.ratio{display:flex;height:56px;border-radius:14px;overflow:hidden;margin-top:28px}
-.ratio span{display:flex;align-items:end;padding:6px 10px;font-size:13px}
-.combos{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));gap:14px;margin-top:20px}
-.combos div{border-radius:16px;padding:22px 18px;display:flex;align-items:center;gap:14px;font-size:15px}
-.combos svg{width:64px;flex:none}
+.ratio{display:flex;height:52px;border-radius:99px;overflow:hidden;margin-top:26px}
+.ratio span{display:flex;align-items:center;padding:0 12px;font-size:13px;font-weight:700;white-space:nowrap;overflow:hidden}
 
-/* tipografia */
-.type{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(18px,3vw,32px);margin-top:40px}
+.type{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(16px,3vw,28px);margin-top:36px}
 @media(max-width:820px){.type{grid-template-columns:1fr}}
-.spec{font-size:clamp(64px,10vw,140px);line-height:.95;font-weight:800;letter-spacing:-.02em}
-.scale div{display:flex;justify-content:space-between;align-items:baseline;gap:16px;border-top:1px solid var(--line);padding:12px 0}
+.spec{font-size:clamp(64px,10vw,130px);line-height:.95;font-weight:800}
+.scale div{display:flex;justify-content:space-between;align-items:baseline;gap:16px;border-top:2px dotted #E2D5C4;padding:12px 0}
 .scale small{font-size:13px;color:var(--soft);flex:none}
-.alpha{font-size:22px;letter-spacing:.04em;font-weight:400;overflow-wrap:anywhere}
 
-/* logos */
-.logo-main{background:var(--li);color:var(--fj);border-radius:26px;display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:28px;align-items:center;padding:clamp(28px,5vw,64px);margin-top:44px}
-.logo-main svg{width:100%;max-width:560px}
-.logo-main p{color:#4D5C64}
-@media(max-width:820px){.logo-main{grid-template-columns:1fr}}
-.min{font-weight:800;font-size:clamp(50px,6.5vw,72px);letter-spacing:-.01em;line-height:1;color:var(--fj)}
-.min em{font-style:normal;color:var(--ca)}
-.sizes{display:flex;align-items:end;gap:18px;flex-wrap:wrap}
-.sizes div{display:flex;flex-direction:column;align-items:center;gap:6px;font-size:13px;color:var(--soft)}
-
-/* construção */
-.build{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:24px;margin-top:40px}
-.build .stage{background:var(--panel);aspect-ratio:1}
-
-/* elementos */
-.sand{background:light-dark(#EFE6D7,#211F1B)}
-.pat{border-radius:22px;overflow:hidden;background:var(--panel)}
+.icons{display:grid;grid-template-columns:repeat(auto-fill,minmax(118px,1fr));gap:12px;margin-top:18px}
+.icons figure{margin:0;background:var(--wh);border-radius:22px;padding:16px 10px 12px;display:flex;flex-direction:column;align-items:center;gap:6px;font-size:14px;font-weight:700;color:var(--soft)}
+.icons svg{width:64px;height:64px}
+.pat{border-radius:26px;overflow:hidden;background:var(--wh)}
 .pat svg{width:100%;aspect-ratio:1/1}
-.pat div{padding:14px 18px 18px}
-.icons{display:grid;grid-template-columns:repeat(auto-fill,minmax(96px,1fr));gap:12px;margin-top:20px}
-.icons figure{margin:0;background:var(--panel);border-radius:18px;padding:18px 8px 12px;display:flex;flex-direction:column;align-items:center;gap:8px;font-size:14px;color:var(--soft)}
-.icons svg{width:40px;height:40px;color:var(--ink)}
+.pat div{padding:12px 18px 16px}
 
-/* estampas */
-.wear{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:20px;margin-top:40px}
-.wear figure{margin:0;background:var(--panel);border-radius:22px;padding:22px}
-.wear svg{width:100%;aspect-ratio:1}
-figcaption{font-size:15px;color:var(--soft);margin-top:10px}
-figcaption b{color:var(--ink);font-weight:500;display:block}
-
-/* aplicações */
-.apps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:20px;margin-top:40px}
-.apps figure{margin:0;border-radius:22px;overflow:hidden;background:var(--panel)}
-.apps .scene{aspect-ratio:4/3;display:grid;place-items:center;padding:8%}
+.apps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:20px;margin-top:40px}
+.apps figure{margin:0;border-radius:28px;overflow:hidden;background:var(--wh)}
+.apps .scene{aspect-ratio:300/220;background:var(--cr)}
 .apps .scene svg{width:100%;height:100%}
-.apps figcaption{padding:0 20px 20px}
+.apps figcaption{padding:4px 20px 20px}
 
-/* regras */
-.rules{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:16px;margin-top:24px}
-.rules figure{margin:0;background:var(--panel);border-radius:18px;padding:18px}
-.rules .stage{aspect-ratio:3/2;padding:10%;background:var(--li);color:var(--fj)}
-.no{color:#A0523A;font-weight:500}
-table{border-collapse:collapse;width:100%;margin-top:24px;font-size:16px}
-th,td{text-align:left;padding:12px 14px 12px 0;border-top:1px solid var(--line);vertical-align:top}
-th{font-weight:500}
+.rules{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:16px;margin-top:20px}
+.rules figure{margin:0;background:var(--wh);border-radius:22px;padding:16px}
+.rules .stage{aspect-ratio:3/2;padding:8%;background:var(--cr)}
+.no{color:#B0574A;font-weight:800}
+table{border-collapse:collapse;width:100%;margin-top:22px;font-size:16px}
+th,td{text-align:left;padding:12px 14px 12px 0;border-top:2px dotted #E2D5C4;vertical-align:top}
+th{font-weight:800}
 .scroll{overflow-x:auto}
-
-footer{background:var(--hero);color:var(--li)}
+footer{background:var(--sa)}
 footer .in{display:flex;flex-wrap:wrap;gap:24px;justify-content:space-between;align-items:center}
-footer svg{width:180px;color:var(--li)}
-footer p{color:#C8D1D5;margin:0;font-size:15px}
-
+footer p{margin:0;font-weight:700;color:var(--ink)}
 @media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal}.stack td:empty{display:none}}
+@media(prefers-reduced-motion:no-preference){.float{animation:bob 5s ease-in-out infinite}.float.b{animation-delay:-2.5s}@keyframes bob{50%{transform:translateY(-8px)}}}
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
 <body>
 
-<!-- Biblioteca de marcas e padrões -->
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
 <defs>
-  <symbol id="wm" viewBox="0 0 262 124">
-    <g fill="none" stroke="currentColor" stroke-width="22" stroke-linecap="round" stroke-linejoin="round">
-      <path d="M30 20V82Q30 104 52 104M12 50H52M82 50V104M126 20V82Q126 104 148 104M108 50H148"/>
-      <circle cx="211" cy="77" r="27"/>
+  <!-- Mascote: base da cabeça do chihuahua -->
+  <g id="dogbase">
+    <path d="M62 94C40 62 32 30 40 12c24 6 44 30 54 54z" fill="#D9AE7E" stroke="#6B574D" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M64 80C51 58 46 38 49 25c15 6 29 22 37 40z" fill="#EBC1BC"/>
+    <path d="M138 94C160 62 168 30 160 12c-24 6-44 30-54 54z" fill="#D9AE7E" stroke="#6B574D" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M136 80C149 58 154 38 151 25c-15 6-29 22-37 40z" fill="#EBC1BC"/>
+    <ellipse cx="100" cy="112" rx="64" ry="55" fill="#E9C49A" stroke="#6B574D" stroke-width="3"/>
+    <path d="M100 74c9 0 12 13 13 25 15 4 27 15 27 31 0 17-18 27-40 27s-40-10-40-27c0-16 12-27 27-31 1-12 4-25 13-25z" fill="#FBF3E6"/>
+    <ellipse cx="58" cy="130" rx="10" ry="6" fill="#F0A9A0" opacity=".6"/><ellipse cx="142" cy="130" rx="10" ry="6" fill="#F0A9A0" opacity=".6"/>
+    <path d="M93 124q7-4 14 0q-2 6-7 7q-5-1-7-7z" fill="#3A2E28"/>
+    <path d="M92 137q4 5 8 0q4 5 8 0" fill="none" stroke="#3A2E28" stroke-width="2.4" stroke-linecap="round"/>
+  </g>
+  <g id="eyes"><circle cx="72" cy="110" r="10" fill="#3A2E28"/><circle cx="128" cy="110" r="10" fill="#3A2E28"/><circle cx="75.5" cy="106" r="3.4" fill="#fff"/><circle cx="131.5" cy="106" r="3.4" fill="#fff"/><circle cx="69" cy="114" r="1.4" fill="#fff"/><circle cx="125" cy="114" r="1.4" fill="#fff"/></g>
+  <symbol id="dog" viewBox="0 0 200 180"><use href="#dogbase"/><use href="#eyes"/></symbol>
+  <symbol id="dog-sleep" viewBox="0 0 200 180"><use href="#dogbase"/><path d="M64 110q8 7 16 0M120 110q8 7 16 0" fill="none" stroke="#3A2E28" stroke-width="3" stroke-linecap="round"/><text x="160" y="40" font-family="Nunito" font-weight="800" font-size="22" fill="#A9C1AE">z</text><text x="176" y="22" font-family="Nunito" font-weight="800" font-size="15" fill="#A9C1AE">z</text></symbol>
+  <symbol id="dog-wink" viewBox="0 0 200 180"><use href="#dogbase"/><circle cx="72" cy="110" r="10" fill="#3A2E28"/><circle cx="75.5" cy="106" r="3.4" fill="#fff"/><path d="M120 112q8-7 16 0" fill="none" stroke="#3A2E28" stroke-width="3" stroke-linecap="round"/></symbol>
+  <symbol id="dog-love" viewBox="0 0 200 180"><use href="#dogbase"/><path d="M72 118c-7-5-11-8-11-12a5 5 0 0 1 11-3 5 5 0 0 1 11 3c0 4-4 7-11 12zM128 118c-7-5-11-8-11-12a5 5 0 0 1 11-3 5 5 0 0 1 11 3c0 4-4 7-11 12z" fill="#8FAFC8"/></symbol>
+  <symbol id="dog-line" viewBox="0 0 200 180"><g fill="none" stroke="currentColor" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"><path d="M62 94C40 62 32 30 40 12c24 6 44 30 54 54M138 94C160 62 168 30 160 12c-24 6-44 30-54 54"/><ellipse cx="100" cy="112" rx="64" ry="55"/><path d="M92 137q4 5 8 0q4 5 8 0"/></g><g fill="currentColor"><circle cx="72" cy="110" r="9"/><circle cx="128" cy="110" r="9"/><path d="M93 124q7-4 14 0q-2 6-7 7q-5-1-7-7z"/></g></symbol>
+  <symbol id="dogfull" viewBox="0 0 200 262">
+    <path d="M146 236c26-2 34-24 22-36" fill="none" stroke="#6B574D" stroke-width="12" stroke-linecap="round"/><path d="M146 236c26-2 34-24 22-36" fill="none" stroke="#D9AE7E" stroke-width="6" stroke-linecap="round"/>
+    <path d="M56 252c-6-42 10-92 44-92s50 50 44 92z" fill="#E9C49A" stroke="#6B574D" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M82 252c-2-30 6-62 18-62s20 32 18 62z" fill="#FBF3E6"/>
+    <ellipse cx="84" cy="252" rx="14" ry="8" fill="#FBF3E6" stroke="#6B574D" stroke-width="3"/><ellipse cx="116" cy="252" rx="14" ry="8" fill="#FBF3E6" stroke="#6B574D" stroke-width="3"/>
+    <path d="M66 158q34 18 68 0l-34 30z" fill="#A9C1AE" stroke="#6B574D" stroke-width="3" stroke-linejoin="round"/>
+    <use href="#dog" width="200" height="180"/>
+  </symbol>
+  <!-- Nome manuscrito -->
+  <symbol id="wm" viewBox="0 0 232 124">
+    <g fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M36 26C34 58 31 88 41 99c6 7 16 4 21-3M18 52q18-5 36-2"/>
+      <path d="M86 66c0 10 0 20 2 27"/>
+      <path d="M120 22c-2 32-4 64 6 75 6 7 16 4 21-3M103 48q18-5 36-2"/>
+      <path d="M186 57c-14 0-24 10-24 22 0 11 9 19 21 19 13 0 23-10 23-22 0-11-8-19-20-19z"/>
     </g>
-    <circle cx="82" cy="17" r="12" fill="var(--dot)"/>
+    <path d="M86 52c-7-4-11-8-11-12a5.5 5.5 0 0 1 11-2.5 5.5 5.5 0 0 1 11 2.5c0 4-4 8-11 12z" fill="var(--heart,#8FAFC8)"/>
   </symbol>
-  <symbol id="sym" viewBox="0 0 100 120">
-    <circle cx="50" cy="24" r="16" fill="var(--dot)"/>
-    <g fill="none" stroke="currentColor" stroke-width="18" stroke-linecap="round">
-      <path d="M14 56Q50 74 86 56M50 66V104"/>
-    </g>
-  </symbol>
-  <symbol id="mono" viewBox="0 0 120 150">
-    <path d="M12 142V62a48 48 0 0 1 96 0V142Z" fill="none" stroke="currentColor" stroke-width="5"/>
-    <circle cx="60" cy="46" r="9" fill="var(--dot)"/>
-    <g fill="none" stroke="currentColor" stroke-width="14" stroke-linecap="round">
-      <path d="M58 66V104Q58 122 76 122M42 84H76"/>
-    </g>
-  </symbol>
-  <symbol id="seal" viewBox="0 0 100 100">
-    <circle cx="50" cy="50" r="50" fill="currentColor"/>
-    <circle cx="50" cy="29" r="9" fill="var(--dot)"/>
-    <g fill="none" stroke="#F7F3EC" stroke-width="11" stroke-linecap="round">
-      <path d="M25 47Q50 59 75 47M50 55V80"/>
-    </g>
-  </symbol>
-  <symbol id="lock" viewBox="0 0 400 124">
-    <use href="#sym" x="0" y="2" width="100" height="120"/>
-    <use href="#wm" x="132" y="0" width="262" height="124"/>
-  </symbol>
+  <symbol id="lockv" viewBox="0 0 240 300"><use href="#dog" x="40" y="0" width="160" height="144"/><use href="#wm" x="4" y="150" width="232" height="124"/></symbol>
+  <symbol id="lockh" viewBox="0 0 400 140"><use href="#dog" x="0" y="0" width="150" height="135"/><use href="#wm" x="160" y="6" width="232" height="124"/></symbol>
+  <!-- Elementos com carinha -->
+  <symbol id="sun" viewBox="0 0 100 100"><g fill="#F6E6CC" stroke="#E2C39A" stroke-width="1.5" id="petals"></g><circle cx="50" cy="50" r="26" fill="#E8BC8B"/><circle cx="41" cy="48" r="2.6" fill="#4A3D37"/><circle cx="59" cy="48" r="2.6" fill="#4A3D37"/><path d="M45 56q5 5 10 0" fill="none" stroke="#4A3D37" stroke-width="2" stroke-linecap="round"/><ellipse cx="36" cy="56" rx="4" ry="2.4" fill="#F0A9A0" opacity=".7"/><ellipse cx="64" cy="56" rx="4" ry="2.4" fill="#F0A9A0" opacity=".7"/></symbol>
+  <symbol id="cloud" viewBox="0 0 120 80"><path d="M28 70a18 18 0 0 1 2-35 25 25 0 0 1 46-8 19 19 0 0 1 28 22 12 12 0 0 1-4 21z" fill="#FFFDF8" stroke="#B8AAA0" stroke-width="2" stroke-linejoin="round"/><circle cx="58" cy="50" r="2.4" fill="#4A3D37"/><circle cx="74" cy="50" r="2.4" fill="#4A3D37"/><path d="M62 57q4 4 8 0" fill="none" stroke="#4A3D37" stroke-width="2" stroke-linecap="round"/><ellipse cx="52" cy="57" rx="4" ry="2.2" fill="#F0A9A0" opacity=".7"/><ellipse cx="80" cy="57" rx="4" ry="2.2" fill="#F0A9A0" opacity=".7"/></symbol>
+  <symbol id="star" viewBox="0 0 100 100"><path d="M50 12l10 22 24 3-18 17 5 24-21-12-21 12 5-24-18-17 24-3z" fill="#F5E1A4" stroke="#F5E1A4" stroke-width="9" stroke-linejoin="round"/><circle cx="43" cy="50" r="2.4" fill="#4A3D37"/><circle cx="57" cy="50" r="2.4" fill="#4A3D37"/><path d="M46 56q4 4 8 0" fill="none" stroke="#4A3D37" stroke-width="2" stroke-linecap="round"/></symbol>
+  <symbol id="star0" viewBox="0 0 100 100"><path d="M50 12l10 22 24 3-18 17 5 24-21-12-21 12 5-24-18-17 24-3z" fill="currentColor" stroke="currentColor" stroke-width="9" stroke-linejoin="round"/></symbol>
+  <symbol id="moon" viewBox="0 0 100 100"><path d="M62 14a36 36 0 1 0 24 56 30 30 0 1 1-24-56z" fill="#F5E1A4" stroke="#F5E1A4" stroke-width="4" stroke-linejoin="round"/><path d="M38 52q4 4 8 0" fill="none" stroke="#4A3D37" stroke-width="2" stroke-linecap="round"/></symbol>
+  <symbol id="rainbow" viewBox="0 0 100 62"><g fill="none" stroke-width="9" stroke-linecap="round"><path d="M14 54a36 36 0 0 1 72 0" stroke="#A9C1AE"/><path d="M24 54a26 26 0 0 1 52 0" stroke="#B9CDDD"/><path d="M34 54a16 16 0 0 1 32 0" stroke="#E9DCC9"/></g></symbol>
+  <symbol id="mobile" viewBox="0 0 120 112"><g fill="none" stroke="#6B574D" stroke-linecap="round"><path d="M60 22v-6a7 7 0 1 0-7-7" stroke-width="2.5"/><path d="M14 44Q60 14 106 44" stroke-width="3"/><path d="M24 39v28M60 26v44M96 39v28" stroke-width="1.3"/></g><use href="#star0" x="12" y="64" width="24" height="24" style="color:#C9C1D6"/><use href="#moon" x="44" y="68" width="32" height="32"/><use href="#star0" x="84" y="64" width="24" height="24" style="color:#C9C1D6"/></symbol>
+  <symbol id="tulip" viewBox="0 0 40 52"><path d="M20 34v15" stroke="#A9C1AE" stroke-width="3" stroke-linecap="round"/><path d="M8 10l6 8 6-10 6 10 6-8v14a12 12 0 0 1-24 0z" fill="#D4A373" stroke="#D4A373" stroke-width="2" stroke-linejoin="round"/></symbol>
+  <symbol id="spark" viewBox="0 0 40 40"><path d="M20 5v30M5 20h30M9.5 9.5l21 21M30.5 9.5l-21 21" stroke="#A9C1AE" stroke-width="3" stroke-linecap="round"/></symbol>
+  <symbol id="paw" viewBox="0 0 40 40"><g fill="currentColor"><ellipse cx="20" cy="27" rx="9" ry="7.5"/><ellipse cx="9" cy="17" rx="3.8" ry="4.8"/><ellipse cx="16" cy="10" rx="3.8" ry="4.8"/><ellipse cx="24" cy="10" rx="3.8" ry="4.8"/><ellipse cx="31" cy="17" rx="3.8" ry="4.8"/></g></symbol>
+  <symbol id="bone" viewBox="0 0 48 24"><path d="M10 8a5 5 0 1 1 6-4h16a5 5 0 1 1 6 4 5 5 0 1 1-6 12H16a5 5 0 1 1-6-12z" fill="currentColor" transform="translate(0 0)"/></symbol>
+  <symbol id="heart" viewBox="0 0 40 40"><path d="M20 34C9 26 4 20 4 14a8 8 0 0 1 16-3 8 8 0 0 1 16 3c0 6-5 12-16 20z" fill="currentColor"/></symbol>
+  <symbol id="arc" viewBox="0 0 30 16"><path d="M4 4q11 12 22 0" fill="none" stroke="#B8C9DA" stroke-width="3.5" stroke-linecap="round"/></symbol>
+  <symbol id="seal" viewBox="0 0 100 100"><circle cx="50" cy="50" r="50" fill="currentColor"/><use href="#dog" x="13" y="16" width="74" height="67"/></symbol>
+  <symbol id="mono" viewBox="0 0 120 120"><g id="scal" fill="#F6E6CC"></g><circle cx="60" cy="60" r="44" fill="#FFFDF8"/><g fill="none" stroke="#6B574D" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M62 30c-2 22-3 42 4 50 5 5 12 3 16-2M46 48q16-4 30-2"/></g><path d="M44 34c-4-3-7-5-7-8a3.6 3.6 0 0 1 7-1.6 3.6 3.6 0 0 1 7 1.6c0 3-3 5-7 8z" fill="#8FAFC8"/></symbol>
 
-  <filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" stitchTiles="stitch"/><feColorMatrix values="0 0 0 0 .25  0 0 0 0 .2  0 0 0 0 .15  0 0 0 .22 0"/></filter>
+  <clipPath id="bagclip"><path d="M70 62H230L240 202H60Z"/></clipPath>
 
-  <pattern id="p-abraco" width="64" height="64" patternUnits="userSpaceOnUse">
-    <rect width="64" height="64" fill="#F7F3EC"/>
-    <g fill="none" stroke="#3F5664" stroke-width="2.6" stroke-linecap="round">
-      <path d="M8 15q8 4 16 0M16 17v11M40 47q8 4 16 0M48 49v11"/>
-    </g>
-    <circle cx="16" cy="9" r="3" fill="#B58863"/><circle cx="48" cy="41" r="3" fill="#B58863"/>
+  <pattern id="p-seda" width="140" height="140" patternUnits="userSpaceOnUse">
+    <rect width="140" height="140" fill="#FFFDF8"/>
+    <use href="#dog" x="10" y="12" width="30" height="27"/>
+    <use href="#rainbow" x="80" y="18" width="34" height="21"/>
+    <use href="#star0" x="54" y="64" width="18" height="18" style="color:#F5E1A4"/>
+    <use href="#paw" x="104" y="74" width="16" height="16" style="color:#B9CDDD"/>
+    <use href="#heart" x="22" y="92" width="14" height="14" style="color:#D9AE7E"/>
+    <use href="#spark" x="76" y="108" width="16" height="16"/>
+    <circle cx="124" cy="126" r="3" fill="#A9C1AE"/><circle cx="46" cy="42" r="2.5" fill="#B9CDDD"/>
   </pattern>
-  <pattern id="p-pontos" width="30" height="30" patternUnits="userSpaceOnUse">
-    <rect width="30" height="30" fill="#E3D5BE"/>
-    <circle cx="7.5" cy="7.5" r="2.4" fill="#3F5664"/><circle cx="22.5" cy="22.5" r="2.4" fill="#F7F3EC"/>
+  <pattern id="p-estrelas" width="72" height="72" patternUnits="userSpaceOnUse">
+    <rect width="72" height="72" fill="#DDE8DF"/>
+    <use href="#star0" x="8" y="8" width="20" height="20" style="color:#FFFDF8"/><use href="#star0" x="46" y="44" width="16" height="16" style="color:#F5E1A4"/>
+    <circle cx="54" cy="16" r="2.6" fill="#FFFDF8"/><circle cx="18" cy="56" r="2.6" fill="#A9C1AE"/>
   </pattern>
-  <pattern id="p-arcos" width="80" height="88" patternUnits="userSpaceOnUse">
-    <rect width="80" height="88" fill="#F7F3EC"/>
-    <g fill="none" stroke-width="7">
-      <path d="M10 44a30 30 0 0 1 60 0" stroke="#A3B19B"/><path d="M20 44a20 20 0 0 1 40 0" stroke="#E3D5BE"/><path d="M30 44a10 10 0 0 1 20 0" stroke="#7D93A1"/>
-      <path d="M-30 88a30 30 0 0 1 60 0M50 88a30 30 0 0 1 60 0" stroke="#A3B19B"/><path d="M-20 88a20 20 0 0 1 40 0M60 88a20 20 0 0 1 40 0" stroke="#E3D5BE"/><path d="M-10 88a10 10 0 0 1 20 0M70 88a10 10 0 0 1 20 0" stroke="#B58863"/>
-    </g>
+  <pattern id="p-patinhas" width="64" height="64" patternUnits="userSpaceOnUse">
+    <rect width="64" height="64" fill="#E6EEF4"/>
+    <use href="#paw" x="8" y="8" width="18" height="18" style="color:#B9CDDD"/><use href="#bone" x="36" y="42" width="22" height="11" style="color:#FFFDF8"/>
+    <circle cx="48" cy="16" r="2.5" fill="#D9AE7E"/>
   </pattern>
-  <pattern id="p-listras" width="28" height="28" patternUnits="userSpaceOnUse">
-    <rect width="28" height="28" fill="#F7F3EC"/><rect width="10" height="28" fill="#C9D3C3"/><rect x="18" width="1.2" height="28" fill="#7D93A1"/>
+  <pattern id="p-nuvens" width="110" height="90" patternUnits="userSpaceOnUse">
+    <rect width="110" height="90" fill="#F4ECDF"/>
+    <use href="#cloud" x="6" y="6" width="54" height="36"/><use href="#moon" x="70" y="50" width="28" height="28"/>
+    <circle cx="86" cy="18" r="2.5" fill="#D4A373"/><circle cx="24" cy="70" r="2.5" fill="#A9C1AE"/>
   </pattern>
-  <pattern id="p-ceu" width="96" height="96" patternUnits="userSpaceOnUse">
-    <rect width="96" height="96" fill="#3F5664"/>
-    <path d="M24 19.5A7.5 7.5 0 1 1 14.5 10a6 6 0 0 0 9.5 9.5z" fill="#F7F3EC"/>
-    <path d="M66 50l2.4 5.2 5.6.6-4.2 3.8 1.2 5.5L66 62.3l-5 2.8 1.2-5.5-4.2-3.8 5.6-.6z" fill="#E3D5BE"/>
-    <circle cx="70" cy="16" r="1.6" fill="#E3D5BE"/><circle cx="20" cy="72" r="1.6" fill="#E3D5BE"/><circle cx="42" cy="38" r="1.2" fill="#A3B19B"/><circle cx="86" cy="84" r="1.2" fill="#A3B19B"/>
-    <path d="M18 86h12a3.6 3.6 0 0 0 .5-7.2A5 5 0 0 0 21 77.5 3.9 3.9 0 0 0 18 86z" fill="#7D93A1"/>
+  <pattern id="p-listras" width="36" height="36" patternUnits="userSpaceOnUse">
+    <rect width="36" height="36" fill="#FFFDF8"/><rect width="12" height="36" fill="#E9DCC9"/><use href="#heart" x="20" y="12" width="10" height="10" style="color:#B9CDDD"/>
   </pattern>
-  <pattern id="p-linho" width="6" height="6" patternUnits="userSpaceOnUse">
-    <rect width="6" height="6" fill="#EDE5D6"/><path d="M0 1.5h6M1.5 0v6" stroke="#DCCFB8" stroke-width=".8"/>
-  </pattern>
-  <pattern id="p-folhas" width="72" height="72" patternUnits="userSpaceOnUse">
-    <rect width="72" height="72" fill="#A3B19B"/>
-    <g fill="none" stroke="#F7F3EC" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-      <path d="M10 30c0-9 6-15 16-16-1 9.5-7 16-16 16zM10 30l9-9"/>
-      <path d="M46 66c0-9 6-15 16-16-1 9.5-7 16-16 16zM46 66l9-9"/>
-    </g>
-    <circle cx="56" cy="20" r="3" fill="#E3D5BE"/><circle cx="22" cy="56" r="3" fill="#3F5664"/>
+  <pattern id="p-xadrez" width="40" height="40" patternUnits="userSpaceOnUse">
+    <rect width="40" height="40" fill="#FFFDF8"/><rect width="20" height="40" fill="#A9C1AE" opacity=".28"/><rect width="40" height="20" fill="#A9C1AE" opacity=".28"/>
   </pattern>
 </defs>
 </svg>
 
 <nav aria-label="Seções">
   <div class="in">
-    <svg aria-label="Tito"><use href="#sym"/></svg>
-    <a href="#conceito">Conceito</a><a href="#cores">Cores</a><a href="#tipografia">Tipografia</a><a href="#logotipo">Logotipo</a><a href="#elementos">Elementos</a><a href="#estampas">Estampas</a><a href="#aplicacoes">Aplicações</a><a href="#uso">Regras de uso</a>
+    <svg viewBox="0 0 400 140" aria-label="Tito"><use href="#lockh"/></svg>
+    <a href="#conceito">Conceito</a><a href="#mascote">Mascote</a><a href="#logotipo">Logotipo</a><a href="#cores">Cores</a><a href="#tipografia">Tipografia</a><a href="#elementos">Elementos</a><a href="#aplicacoes">Aplicações</a><a href="#uso">Regras de uso</a>
   </div>
 </nav>
 
-<header class="hero band" style="padding-bottom:0">
+<header class="hero band">
   <div class="in">
-    <svg class="mark" viewBox="0 0 400 124" role="img" aria-label="Logotipo Tito"><use href="#lock"/></svg>
-    <div class="copy">
-      <h1>Uma marca de braços abertos esperando o Tito chegar.</h1>
-      <p class="lead" style="color:#D7DEE1">O pingo do i, em caramelo, vira a cabeça de um pequeno personagem de braços abertos. Toda a identidade nasce desse gesto, do chá de bebê à porta da maternidade e depois: amor, família, proteção e alegria.</p>
-      <div class="kw"><span>Alegre</span><span>Fofo</span><span>Moderno</span><span>Acolhedor</span><span>Atemporal</span></div>
+    <div>
+      <h1>Tito está chegando, e o melhor amigo dele também.</h1>
+      <p class="lead">A identidade visual do Tito tem um mascote: um chihuahua pequenininho, corajoso e cheio de amor, que vai acompanhar ele do chá de bebê aos primeiros passos. Tons pastel, carinhas sorridentes e o nome escrito à mão, como um bilhete de carinho.</p>
+      <div class="kw"><span>Fofo</span><span>Alegre</span><span>Acolhedor</span><span>Delicado</span><span>Moderno</span></div>
+    </div>
+    <div class="art" role="img" aria-label="Mascote chihuahua com o nome Tito, sol, nuvem, estrela e arco-íris">
+      <svg viewBox="0 0 240 300" style="left:18%;top:8%;width:64%;color:#6B574D"><use href="#lockv"/></svg>
+      <svg viewBox="0 0 100 100" class="float" style="left:0;top:2%;width:20%"><use href="#sun"/></svg>
+      <svg viewBox="0 0 120 80" class="float b" style="right:0;top:12%;width:24%"><use href="#cloud"/></svg>
+      <svg viewBox="0 0 100 100" class="float b" style="left:2%;bottom:16%;width:15%"><use href="#star"/></svg>
+      <svg viewBox="0 0 100 62" style="right:4%;bottom:10%;width:20%"><use href="#rainbow"/></svg>
+      <svg viewBox="0 0 40 40" style="left:24%;top:4%;width:6%"><use href="#spark"/></svg>
+      <svg viewBox="0 0 40 52" style="right:22%;bottom:2%;width:6%"><use href="#tulip"/></svg>
+      <svg viewBox="0 0 30 16" style="left:12%;bottom:4%;width:6%"><use href="#arc"/></svg>
     </div>
   </div>
-  <div class="arches" role="presentation"></div>
 </header>
 
-<section id="conceito" class="band">
+<section id="conceito" class="band sage">
   <div class="in manifest">
     <div>
-      <h2>O abraço é o conceito: um gesto que cabe num bebê e num adulto.</h2>
-      <p class="lead">A marca recusa os clichês do enxoval (ursinhos sorridentes, azul-bebê, letras infladas) e fala a língua das marcas infantis europeias: poucas formas, cores de natureza, espaço em branco e cuidado nos detalhes.</p>
-      <p>O nome é escrito em minúsculas gordinhas e arredondadas, como blocos de montar macios: nada de serifas, nada de enfeites. Os dois t terminam numa curvinha que sorri, o o é um círculo perfeito, símbolo de proteção e de família, e o pingo do i é o <b>ponto de afeto</b>, a única nota quente da marca.</p>
-      <p>A marca chega antes do bebê: no convite do chá, no enxoval e na porta da maternidade. Por ser simples e geométrica, não envelhece com ele: funciona num body de recém-nascido, numa mochila escolar e, mais tarde, numa assinatura pessoal.</p>
+      <h2>Pequeno, corajoso e cheio de amor.</h2>
+      <p class="lead">O chihuahua é o menor cachorro do mundo e um dos mais leais: cuida da sua família como se fosse gigante. É assim que a marca vê o Tito, pequeno no tamanho e enorme no amor que já desperta antes mesmo de nascer.</p>
+      <p>A identidade é um pequeno universo ilustrado: o mascote, um sol, uma nuvem e estrelinhas com carinhas sorridentes, um arco-íris e um móbile. Tudo em traço fino, formas arredondadas e cores pastel de quarto de bebê, sobre um fundo creme que lembra papel de algodão.</p>
+      <p>Não é uma loja: é a marca pessoal do Tito, para o chá de bebê, a maternidade, o enxoval, as lembrancinhas e os primeiros aniversários.</p>
     </div>
     <div class="pillars">
-      <div><b>Essência</b><span>Ser recebido de braços abertos.</span></div>
-      <div><b>Promessa</b><span>Tudo que leva o nome Tito é feito com cuidado, para durar e ser guardado.</span></div>
-      <div><b>Tom de voz</b><span>Caloroso, simples e gentil. Frases curtas, sem diminutivos em excesso.</span></div>
-      <div><b>Referências</b><span>Minimalismo escandinavo, ateliês de roupa infantil franceses e dinamarqueses, tipografia geométrica de Bauhaus.</span></div>
-      <div><b>O que evitamos</b><span>Cores saturadas, brilhos, sombras, personagens licenciados e excesso de enfeites.</span></div>
+      <div><b>Essência</b><span>O melhor amigo do Tito chega junto com ele.</span></div>
+      <div><b>Personalidade</b><span>Fofa, alegre e delicada, com um toque moderno e limpo.</span></div>
+      <div><b>Tom de voz</b><span>Carinhoso e simples: "seja bem-vindo", "feito com amor", "obrigado por esperar comigo".</span></div>
+      <div><b>Referências</b><span>Papelaria infantil coreana e japonesa, ilustração kawaii, enxovais europeus em tons neutros.</span></div>
+      <div><b>O que evitamos</b><span>Cores fortes, brilho, personagens licenciados e excesso de enfeites.</span></div>
     </div>
   </div>
 </section>
 
-<section id="cores" class="band sage">
+<section id="mascote" class="band">
   <div class="in">
-    <h2>Cinco cores tiradas da natureza, com um único ponto quente.</h2>
-    <p class="lead">O azul acinzentado dá proteção e serenidade sem cair no azul-bebê; linho e areia trazem aconchego de tecido natural; a sálvia representa o crescimento; o caramelo, usado com parcimônia, é o afeto.</p>
-    <div class="grid g4" id="swatches"></div>
-    <div class="ratio" aria-label="Proporção de uso das cores">
-      <span style="flex:40;background:#F7F3EC;color:#3F5664">Linho 40%</span>
-      <span style="flex:25;background:#3F5664;color:#F7F3EC">Fiorde 25%</span>
-      <span style="flex:15;background:#E3D5BE;color:#3F5664">Areia 15%</span>
-      <span style="flex:10;background:#A3B19B;color:#22313A">Sálvia 10%</span>
-      <span style="flex:5;background:#7D93A1"></span>
-      <span style="flex:5;background:#B58863"></span>
-    </div>
-    <p class="sm" style="margin-top:10px">Névoa (5%) e Caramelo (5%) aparecem só em detalhes: o ponto de afeto, fios de bordado, ícones e pequenos acentos.</p>
-    <h3 style="margin-top:40px">Combinações aprovadas</h3>
-    <div class="combos" id="combos"></div>
-  </div>
-</section>
-
-<section id="tipografia" class="band">
-  <div class="in">
-    <h2>Um lettering gordinho para o nome e a Nunito para todo o resto.</h2>
-    <p class="lead">O logotipo é desenhado exclusivamente e não deve ser digitado. Para textos, a Nunito: sans-serif moderna com pontas arredondadas, amigável sem ser infantilizada, que repete o traço macio do logotipo. É gratuita (Google Fonts) e vai do leve ao extranegrito.</p>
-    <div class="type">
-      <div class="card">
-        <div class="spec">Aa Tt Oo</div>
-        <p class="alpha">ABCDEFGHIJKLMNOPQRSTUVWXYZ<br>abcdefghijklmnopqrstuvwxyz<br>0123456789 &amp; ! ? ·</p>
-        <p class="sm">Nunito: títulos em Bold 700, textos em Regular 400, destaques em SemiBold 600. O ExtraBold 800 fica reservado a números e palavras curtas, como datas e nomes.</p>
-      </div>
-      <div class="card scale">
-        <div><span style="font-size:44px;font-weight:700;line-height:1">Título</span><small>Nunito 700 · 44/46</small></div>
-        <div><span style="font-size:28px;font-weight:600">Subtítulo</span><small>Nunito 600 · 28/32</small></div>
-        <div><span style="font-size:20px;font-weight:800">Destaque</span><small>Nunito 800 · 20/26</small></div>
-        <div><span style="font-size:17px;font-weight:400">Texto corrido, leve e arejado.</span><small>Nunito 400 · 17/27</small></div>
-        <div><span style="font-size:13px;font-weight:600">Legenda e etiqueta</span><small>Nunito 600 · 13/18</small></div>
-        <p class="sm" style="margin-top:12px">Para convites, use a Nunito ExtraBold grande e em minúsculas, como o logotipo. Não use fontes cursivas nem decorativas.</p>
-      </div>
+    <h2>O mascote: um chihuahua com orelhonas e bochechas rosadas.</h2>
+    <p class="lead">As orelhas grandes em triângulo são a marca registrada do chihuahua e o que faz o mascote ser reconhecido de longe. Pelagem caramelo-clara, focinho creme, olhinhos brilhantes e uma bandana sálvia no pescoço.</p>
+    <div class="faces">
+      <figure><svg viewBox="0 0 200 180"><use href="#dog"/></svg><figcaption><b>Feliz</b>Expressão principal, usada no logotipo.</figcaption></figure>
+      <figure><svg viewBox="0 0 200 180"><use href="#dog-sleep"/></svg><figcaption><b>Dormindo</b>Para pijamas, mantas e hora de nanar.</figcaption></figure>
+      <figure><svg viewBox="0 0 200 180"><use href="#dog-wink"/></svg><figcaption><b>Piscando</b>Para convites e mensagens divertidas.</figcaption></figure>
+      <figure><svg viewBox="0 0 200 180"><use href="#dog-love"/></svg><figcaption><b>Apaixonado</b>Para agradecimentos e lembrancinhas.</figcaption></figure>
+      <figure><svg viewBox="0 0 200 262" style="aspect-ratio:200/262;max-height:180px;margin:auto"><use href="#dogfull"/></svg><figcaption><b>Corpo inteiro</b>Sentadinho com a bandana, para ilustrações.</figcaption></figure>
+      <figure><svg viewBox="0 0 200 180" style="color:#A9C1AE"><use href="#dog-line"/></svg><figcaption><b>Só traço</b>Para tampas de caixa, carimbos e bordados.</figcaption></figure>
     </div>
   </div>
 </section>
 
-<section id="logotipo" class="band sand">
+<section id="logotipo" class="band rose">
   <div class="in">
-    <h2>Cinco versões do logotipo, do outdoor ao bordado de um centímetro.</h2>
-    <div class="logo-main">
-      <svg viewBox="0 0 400 124" role="img" aria-label="Logotipo principal"><use href="#lock"/></svg>
-      <div>
-        <h3>1. Logotipo principal</h3>
-        <p>Símbolo do abraço ao lado do nome. É a assinatura completa: use em convites, embalagens, site, perfil e sempre que houver espaço.</p>
-        <p class="sm">Personalização: t com curvinha sorridente, o redondo e o pingo do i em caramelo, que reaparece como cabeça do símbolo.</p>
-      </div>
-    </div>
+    <h2>O nome escrito à mão, com um coração no lugar do pingo do i.</h2>
+    <p class="lead">"tito" em letra cursiva de traço fino e contínuo, com as letras dançando levemente fora da linha. O i fica menor e o pingo vira um coração azul. Junto do mascote, forma a assinatura completa.</p>
     <div class="grid g2">
-      <div class="card">
-        <div class="stage" style="background:var(--li)"><svg viewBox="0 0 262 124" style="color:var(--fj)" role="img" aria-label="Logotipo só com o nome"><use href="#wm"/></svg></div>
-        <h3>Logotipo nominal</h3>
-        <p class="sm">O nome sozinho, para faixas estreitas, rótulos e cabeçalhos.</p>
-      </div>
-      <div class="card">
-        <div class="stage" style="background:var(--li)"><span class="min">tito<em>.</em></span></div>
-        <h3>2. Versão tipográfica minimalista</h3>
-        <p class="sm">Nunito ExtraBold em minúsculas com o ponto caramelo no final. Para usos discretos: assinatura de e-mail, papelaria, carimbos.</p>
-      </div>
-      <div class="card">
-        <div class="stage" style="background:var(--fj)"><svg viewBox="0 0 120 150" style="color:var(--li);height:100%" role="img" aria-label="Monograma t"><use href="#mono"/></svg></div>
-        <h3>3. Monograma t</h3>
-        <p class="sm">O t sorridente sob um arco escandinavo, como uma porta ou janela de casa. Para bordados em toalhas, mantas, travesseiros e lacres.</p>
-      </div>
-      <div class="card">
-        <div class="stage" style="background:var(--li)"><svg viewBox="0 0 100 120" style="color:var(--fj);height:100%" role="img" aria-label="Símbolo"><use href="#sym"/></svg></div>
-        <h3>4. Símbolo do abraço</h3>
-        <p class="sm">O pingo do i vira cabeça sobre braços abertos e um corpinho. Funciona sozinho como ícone, estampa, botão de roupa ou carimbo.</p>
-      </div>
+      <div class="card"><div class="stage" style="background:var(--cr)"><svg viewBox="0 0 240 300" style="color:#6B574D" role="img" aria-label="Logotipo principal vertical"><use href="#lockv"/></svg></div><h3>1. Logotipo principal</h3><p class="sm">Mascote sobre o nome. Para tampas de caixa, convites, tags e a porta da maternidade.</p></div>
+      <div class="card"><div class="stage" style="background:var(--cr)"><svg viewBox="0 0 400 140" style="color:#6B574D" role="img" aria-label="Logotipo horizontal"><use href="#lockh"/></svg></div><h3>2. Versão horizontal</h3><p class="sm">Para faixas, etiquetas compridas, cabeçalhos e rodapés.</p></div>
     </div>
-    <div class="card" style="margin-top:24px">
-      <h3>5. Versão reduzida</h3>
-      <p class="sm">Selo circular com traço engrossado em 10% e espaços abertos para não fechar quando bordado ou impresso pequeno. Abaixo, em tamanho real de tela.</p>
-      <div class="sizes" style="color:var(--fj)">
-        <div><svg width="16" height="16" style="color:#3F5664"><use href="#seal"/></svg>16 px</div>
-        <div><svg width="24" height="24" style="color:#3F5664"><use href="#seal"/></svg>24 px</div>
-        <div><svg width="32" height="32" style="color:#3F5664"><use href="#seal"/></svg>32 px</div>
-        <div><svg width="64" height="64" style="color:#3F5664"><use href="#seal"/></svg>64 px</div>
-        <div><svg width="96" height="96" style="color:#A3B19B"><use href="#seal"/></svg>96 px sálvia</div>
-        <div><svg width="96" height="96" style="color:#B58863;--dot:#3F5664"><use href="#seal"/></svg>96 px caramelo</div>
+    <div class="grid g4">
+      <div class="card"><div class="stage" style="background:var(--cr)"><svg viewBox="0 0 232 124" style="color:#6B574D" role="img" aria-label="Nome manuscrito"><use href="#wm"/></svg></div><h3>3. Nome manuscrito</h3><p class="sm">Só o nome, em marrom, branco ou azul sobre fundos claros e sálvia.</p></div>
+      <div class="card"><div class="stage" style="background:var(--sa2)"><svg viewBox="0 0 120 120" role="img" aria-label="Monograma"><use href="#mono"/></svg></div><h3>4. Monograma</h3><p class="sm">O t manuscrito com o coraçãozinho dentro de um selo de pétalas. Para bordados e lacres.</p></div>
+      <div class="card"><div class="stage" style="background:var(--cr)"><svg viewBox="0 0 200 180" role="img" aria-label="Símbolo"><use href="#dog"/></svg></div><h3>5. Símbolo</h3><p class="sm">A carinha do mascote sozinha. Ícone, adesivo, botão de roupa, avatar.</p></div>
+      <div class="card"><div class="stage" style="background:var(--cr);gap:10px;grid-auto-flow:column;align-items:end;padding:8%">
+        <svg width="20" height="20" style="color:#DDE8DF"><use href="#seal"/></svg><svg width="32" height="32" style="color:#DDE8DF"><use href="#seal"/></svg><svg width="56" height="56" style="color:#E6EEF4"><use href="#seal"/></svg><svg width="80" height="80" style="color:#A9C1AE"><use href="#seal"/></svg></div>
+        <h3>6. Versão reduzida</h3><p class="sm">Carinha dentro de um círculo de cor, legível de 20 px a 8 mm. Para etiquetas e favicon.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="cores" class="band">
+  <div class="in">
+    <h2>Uma paleta de quarto de menino: creme, azul bebê, sálvia e manteiga.</h2>
+    <p class="lead">Cores claras e quentes que acalmam e combinam com qualquer enxoval. O creme é o fundo de tudo; azul bebê acinzentado e sálvia são as cores principais, um azul de menino suave e elegante, longe do azul forte; o caramelo é a cor do próprio mascote; o marrom suave substitui o preto em traços e textos.</p>
+    <div class="grid g4" id="swatches" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr))"></div>
+    <div class="ratio" aria-label="Proporção de uso">
+      <span style="flex:40;background:#FBF6EC;box-shadow:inset 0 0 0 1.5px #E9DCC9">Creme 40%</span><span style="flex:18;background:#A9C1AE">Sálvia 18%</span><span style="flex:14;background:#B9CDDD">Azul 14%</span><span style="flex:10;background:#E9DCC9">Areia 10%</span><span style="flex:7;background:#F5E1A4"></span><span style="flex:6;background:#D4A373"></span><span style="flex:5;background:#6B574D"></span>
+    </div>
+    <p class="sm" style="margin-top:10px">Manteiga, caramelo e marrom aparecem em detalhes: estrelas, mascote, traços e textos.</p>
+  </div>
+</section>
+
+<section id="tipografia" class="band sand">
+  <div class="in">
+    <h2>O nome é desenhado à mão; os textos usam a Nunito.</h2>
+    <p class="lead">A Nunito tem pontas arredondadas e letras abertas, moderna e fácil de ler, e acompanha a suavidade das ilustrações sem competir com o nome manuscrito. É gratuita no Google Fonts.</p>
+    <div class="type">
+      <div class="card"><div class="spec">Aa Bb Cc</div><p style="font-size:20px;overflow-wrap:anywhere">ABCDEFGHIJKLMNOPQRSTUVWXYZ<br>abcdefghijklmnopqrstuvwxyz<br>0123456789 ! ? &amp;</p><p class="sm">Títulos em ExtraBold 800, subtítulos em Bold 700, textos em Regular 400. Sempre em marrom suave, nunca em preto puro.</p></div>
+      <div class="card scale">
+        <div><span style="font-size:40px;font-weight:800;line-height:1">Chá do Tito</span><small>Nunito 800 · 40</small></div>
+        <div><span style="font-size:26px;font-weight:700">Seja bem-vindo</span><small>Nunito 700 · 26</small></div>
+        <div><span style="font-size:17px">Obrigado por esperar comigo.</span><small>Nunito 400 · 17</small></div>
+        <div><span style="font-size:13px;font-weight:700">feito com amor</span><small>Nunito 700 · 13</small></div>
+        <p class="sm" style="margin-top:12px">Frases curtas e em minúsculas combinam com o nome manuscrito. Evite fontes cursivas prontas: a única letra à mão da marca é o nome do Tito.</p>
       </div>
     </div>
   </div>
 </section>
 
-<section class="band">
+<section id="elementos" class="band">
   <div class="in">
-    <h2>Construção: traço gordinho, pontas redondas e um círculo.</h2>
-    <p class="lead">Todas as letras usam um único traço grosso (x) com pontas redondas. A altura das minúsculas é 3,5x, o o é um círculo perfeito e o pingo do i, o ponto de afeto, tem 1,1x. O t termina numa curvinha que lembra um sorriso.</p>
-    <div class="build">
-      <div class="card">
-        <div class="stage" style="background:var(--li);aspect-ratio:2/1;padding:6%">
-          <svg viewBox="-16 -12 296 144" style="color:var(--fj)">
-            <g stroke="#B58863" stroke-width=".8" fill="none" stroke-dasharray="3 3">
-              <path d="M-16 9h296M-16 39h296M-16 115h296"/>
-              <circle cx="211" cy="77" r="38"/><path d="M30-12v144M82-12v144M126-12v144M211-12v144"/>
-            </g>
-            <use href="#wm" width="262" height="124"/>
-          </svg>
-        </div>
-        <p class="sm">Linha de base, altura das minúsculas e ascendentes: tudo se alinha ao círculo do o.</p>
-      </div>
-      <div class="card">
-        <div class="stage" style="background:var(--li);aspect-ratio:2/1;padding:6%">
-          <svg viewBox="-60 -40 220 200" style="color:var(--fj)">
-            <rect x="-38" y="-18" width="176" height="156" fill="none" stroke="#B58863" stroke-width="1" stroke-dasharray="4 3"/>
-            <circle cx="50" cy="22" r="26" fill="none" stroke="#A3B19B" stroke-width="1"/>
-            <text x="-34" y="-24" font-size="12" fill="#B58863" font-family="Nunito">área de proteção = 2 × ponto</text>
-            <use href="#sym" width="100" height="120"/>
-          </svg>
-        </div>
-        <p class="sm">Área de proteção: em volta de qualquer versão, deixe livre o dobro do diâmetro do ponto de afeto.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section id="elementos" class="band sage">
-  <div class="in">
-    <h2>Padrões, ícones e texturas que repetem o mesmo traço do logotipo.</h2>
-    <p class="lead">Todos os elementos usam pontas arredondadas, círculos e arcos, com as cinco cores da paleta. Assim, qualquer combinação entre eles parece da mesma família.</p>
-    <h3 style="margin-top:40px">Padrões exclusivos</h3>
-    <div class="grid g3" id="patterns" style="margin-top:16px"></div>
-
-    <h3 style="margin-top:48px">Ícones personalizados</h3>
-    <p class="sm">Grade de 24 px, traço de 1,6 px, cantos e pontas arredondados. Para convites, etiquetas de cuidado, álbum de fotos e redes sociais.</p>
+    <h2>Um pequeno universo de amigos com carinha.</h2>
+    <p class="lead">Ícones arredondados em traço fino, alguns com olhinhos e bochechas, para espalhar pelas peças, como num papel de seda estampado.</p>
     <div class="icons" id="icons"></div>
-
-    <h3 style="margin-top:48px">Texturas, molduras e grafismos</h3>
-    <div class="grid g3" style="margin-top:16px">
-      <div class="pat">
-        <svg viewBox="0 0 200 200"><rect width="200" height="200" fill="url(#p-linho)"/><rect width="200" height="200" filter="url(#grain)"/></svg>
-        <div><b>Linho</b><p class="sm">Trama fina sobre areia, para fundos de papelaria e embalagens. Imprimir em papel com textura natural.</p></div>
-      </div>
-      <div class="pat">
-        <svg viewBox="0 0 200 200"><rect width="200" height="200" fill="#E3D5BE"/><rect width="200" height="200" filter="url(#grain)"/><circle cx="100" cy="100" r="58" fill="#F7F3EC"/><circle cx="100" cy="100" r="58" fill="none" stroke="#3F5664" stroke-width="1.2" stroke-dasharray="1 5" stroke-linecap="round"/><text x="100" y="96" text-anchor="middle" font-family="Nunito" font-size="15" fill="#3F5664">Tito</text><text x="100" y="116" text-anchor="middle" font-family="Nunito" font-size="11" fill="#7D93A1">chegando em breve</text></svg>
-        <div><b>Moldura pontilhada</b><p class="sm">Círculo com pontos de bordado. Para ultrassom, fotos de mêsversário, adesivos e capas de álbum.</p></div>
-      </div>
-      <div class="pat">
-        <svg viewBox="0 0 200 200"><rect width="200" height="200" fill="#3F5664"/><path d="M46 176V92a54 54 0 0 1 108 0v84z" fill="#F7F3EC"/><path d="M56 176V92a44 44 0 0 1 88 0v84" fill="none" stroke="#B58863" stroke-width="1.2"/><g transform="translate(86 104) scale(.28)" style="color:#3F5664"><use href="#sym" width="100" height="120"/></g></svg>
-        <div><b>Moldura arco</b><p class="sm">A janela do monograma vira porta-retrato. Para convites, cartões e quadros de quarto.</p></div>
-      </div>
-      <div class="pat">
-        <svg viewBox="0 0 200 200"><rect width="200" height="200" fill="#F7F3EC"/><g fill="none" stroke-linecap="round"><path d="M20 150a80 80 0 0 1 160 0" stroke="#A3B19B" stroke-width="12"/><path d="M42 150a58 58 0 0 1 116 0" stroke="#E3D5BE" stroke-width="12"/><path d="M64 150a36 36 0 0 1 72 0" stroke="#7D93A1" stroke-width="12"/></g><circle cx="100" cy="150" r="9" fill="#B58863"/><path d="M10 172h180" stroke="#3F5664" stroke-width="1.2"/></svg>
-        <div><b>Arco-íris de linho</b><p class="sm">Grafismo decorativo para paredes, capas de caderno e divisórias de convite.</p></div>
-      </div>
-      <div class="pat">
-        <svg viewBox="0 0 200 200"><rect width="200" height="200" fill="#E7EBE2"/><g fill="none" stroke="#3F5664" stroke-width="2.4" stroke-linecap="round"><path d="M20 100q20 10 40 0t40 0 40 0 40 0"/><path d="M20 126q20 10 40 0t40 0 40 0 40 0" stroke="#A3B19B"/></g><g fill="#B58863"><circle cx="40" cy="70" r="4"/><circle cx="100" cy="70" r="4"/><circle cx="160" cy="70" r="4"/></g></svg>
-        <div><b>Ondas e pontos</b><p class="sm">Faixas e barrados para toalhas, golas e rodapés de papelaria.</p></div>
-      </div>
-      <div class="pat">
-        <svg viewBox="0 0 200 200"><rect width="200" height="200" fill="#F7F3EC"/><rect x="20" y="20" width="160" height="160" rx="18" fill="none" stroke="#3F5664" stroke-width="1.2"/><g fill="none" stroke="#B58863" stroke-width="2.4" stroke-linecap="round"><path d="M30 52a22 22 0 0 1 22-22M148 30a22 22 0 0 1 22 22M170 148a22 22 0 0 1-22 22M52 170a22 22 0 0 1-22-22"/></g><text x="100" y="106" text-anchor="middle" font-family="Nunito" font-size="16" fill="#3F5664">bem-vindo</text></svg>
-        <div><b>Moldura cantos</b><p class="sm">Retângulo de cantos arredondados com arcos caramelo. Para cardápios de festa, tags e plaquinhas.</p></div>
-      </div>
-    </div>
+    <h3 style="margin-top:44px">Estampas exclusivas</h3>
+    <div class="grid g3" id="patterns" style="margin-top:14px"></div>
   </div>
 </section>
 
-<section id="estampas" class="band">
+<section id="aplicacoes" class="band sage">
   <div class="in">
-    <h2>Estampas para roupas e acessórios.</h2>
-    <p class="lead">Estampa corrida em fundo claro para o dia a dia, céu noturno para pijamas, e o símbolo sozinho como aplique no peito.</p>
-    <div class="wear" id="wear"></div>
-  </div>
-</section>
-
-<section id="aplicacoes" class="band sand">
-  <div class="in">
-    <h2>Aplicações: a marca no tecido, no papel e na tela.</h2>
+    <h2>Aplicações: do chá de bebê ao enxoval.</h2>
+    <p class="lead">Peças para a chegada do Tito. Não são produtos à venda: são as lembranças, a papelaria e os objetos que levam a marca dele.</p>
     <div class="apps">
-      <figure>
-        <div class="scene" style="background:#E3D5BE"><svg viewBox="0 0 240 150">
-          <rect x="20" y="40" width="200" height="70" rx="4" fill="#3F5664"/>
-          <path d="M20 40h-10l10 35-10 35h10z" fill="#2F424D"/>
-          <rect x="28" y="46" width="184" height="58" rx="2" fill="none" stroke="#7D93A1" stroke-width="1" stroke-dasharray="3 2"/>
-          <g style="color:#F7F3EC"><use href="#sym" x="52" y="54" width="34" height="42"/><use href="#wm" x="98" y="58" width="96" height="34"/></g>
-        </svg></div>
-        <figcaption><b>Etiqueta tecida de roupa</b>Fiorde com fio off-white e ponto caramelo, 50 × 18 mm, dobra na lateral.</figcaption>
-      </figure>
-      <figure>
-        <div class="scene" style="background:#EDE5D6"><svg viewBox="0 0 240 180">
-          <rect width="240" height="180" fill="url(#p-linho)"/>
-          <circle cx="120" cy="90" r="70" fill="none" stroke="#C7B89E" stroke-width="10"/>
-          <circle cx="120" cy="90" r="64" fill="none" stroke="#A89878" stroke-width="1"/>
-          <g fill="none" stroke="#3F5664" stroke-width="7" stroke-linecap="round" stroke-dasharray="4 2.4">
-            <path d="M88 86Q120 101 152 86M120 94V132"/>
-          </g>
-          <circle cx="120" cy="62" r="10" fill="#B58863"/>
-          <circle cx="120" cy="62" r="10" fill="none" stroke="#9A6F4D" stroke-width="1" stroke-dasharray="2 1.5"/>
-        </svg></div>
-        <figcaption><b>Bordado do símbolo</b>Ponto haste em azul fiorde, ponto cheio caramelo. Mínimo de 25 mm de altura.</figcaption>
-      </figure>
-      <figure>
-        <div class="scene" style="background:#A3B19B"><svg viewBox="0 0 240 180">
-          <path d="M80 20h80l14 14v126H66V34z" fill="#E3D5BE"/>
-          <circle cx="120" cy="36" r="6" fill="#A3B19B"/>
-          <path d="M120 30C110 10 96 6 86 0" stroke="#F7F3EC" stroke-width="1.4" fill="none"/>
-          <g style="color:#3F5664"><use href="#mono" x="94" y="58" width="52" height="66"/></g>
-          <text x="120" y="146" text-anchor="middle" font-family="Nunito" font-size="10" fill="#3F5664" letter-spacing="1.5">feito com carinho</text>
-        </svg></div>
-        <figcaption><b>Tag de roupa e presente</b>Papel areia 300 g com cordão de algodão e monograma em hot stamping fosco.</figcaption>
-      </figure>
-      <figure>
-        <div class="scene" style="background:#3F5664"><svg viewBox="0 0 240 180">
-          <rect x="44" y="26" width="152" height="128" rx="3" fill="#F7F3EC" transform="rotate(-3 120 90)"/>
-          <g transform="rotate(-3 120 90)">
-            <rect x="44" y="26" width="152" height="34" fill="url(#p-abraco)"/>
-            <g style="color:#3F5664"><use href="#wm" x="82" y="74" width="76" height="26"/></g>
-            <text x="120" y="122" text-anchor="middle" font-family="Nunito" font-size="9" fill="#3F5664">Obrigado por fazer parte</text>
-            <text x="120" y="134" text-anchor="middle" font-family="Nunito" font-size="9" fill="#3F5664">da nossa história.</text>
-          </g>
-        </svg></div>
-        <figcaption><b>Cartão de agradecimento</b>A6, papel algodão off-white, faixa com a estampa Abraço no topo.</figcaption>
-      </figure>
-      <figure>
-        <div class="scene" style="background:#F7F3EC"><svg viewBox="0 0 240 180">
-          <g style="color:#3F5664"><use href="#seal" x="34" y="44" width="92" height="92"/></g>
-          <g style="color:#A3B19B"><use href="#seal" x="132" y="30" width="62" height="62"/></g>
-          <g style="color:#B58863;--dot:#3F5664"><use href="#seal" x="140" y="102" width="50" height="50"/></g>
-        </svg></div>
-        <figcaption><b>Adesivos e lacres</b>Selo reduzido em três cores para fechar embalagens, lembrancinhas e envelopes.</figcaption>
-      </figure>
-      <figure>
-        <div class="scene" style="background:#E7EBE2"><svg viewBox="0 0 240 180">
-          <rect x="72" y="8" width="96" height="164" rx="16" fill="#22313A"/>
-          <rect x="77" y="13" width="86" height="154" rx="12" fill="#F7F3EC"/>
-          <circle cx="120" cy="50" r="22" fill="#3F5664"/>
-          <g style="color:#F7F3EC"><use href="#sym" x="110" y="36" width="20" height="24"/></g>
-          <text x="120" y="88" text-anchor="middle" font-family="Nunito" font-size="10" fill="#22313A">tito.</text>
-          <g fill="#E3D5BE"><rect x="84" y="98" width="23" height="23"/><rect x="109" y="98" width="23" height="23" fill="#A3B19B"/><rect x="134" y="98" width="23" height="23" fill="#7D93A1"/><rect x="84" y="123" width="23" height="23" fill="url(#p-pontos)"/><rect x="109" y="123" width="23" height="23" fill="#3F5664"/><rect x="134" y="123" width="23" height="23"/></g>
-        </svg></div>
-        <figcaption><b>Perfil e álbum digital</b>Avatar com o símbolo em fundo fiorde e grade de fotos alternada com cores da paleta.</figcaption>
-      </figure>
-      <figure>
-        <div class="scene" style="background:#7D93A1"><svg viewBox="0 0 240 180">
-          <rect x="70" y="10" width="100" height="160" rx="50" fill="#F7F3EC"/>
-          <path d="M80 152a40 40 0 0 1 80 0" fill="none" stroke="#A3B19B" stroke-width="8" stroke-linecap="round"/>
-          <path d="M94 152a26 26 0 0 1 52 0" fill="none" stroke="#E3D5BE" stroke-width="8" stroke-linecap="round"/>
-          <g style="color:#3F5664"><use href="#sym" x="106" y="24" width="28" height="34"/><use href="#wm" x="90" y="64" width="60" height="28"/></g>
-          <text x="120" y="104" text-anchor="middle" font-family="Nunito" font-weight="700" font-size="9" fill="#7D93A1">seja bem-vindo</text>
-          <path d="M120 10V0" stroke="#B58863" stroke-width="2"/>
-        </svg></div>
-        <figcaption><b>Enfeite de porta da maternidade</b>Placa em arco de MDF pintado ou feltro, com o símbolo e o nome. Espaço para data e peso no verso.</figcaption>
-      </figure>
-      <figure>
-        <div class="scene" style="background:#E7EBE2"><svg viewBox="0 0 240 180">
-          <rect x="62" y="14" width="116" height="152" rx="10" fill="#F7F3EC"/>
-          <rect x="62" y="14" width="116" height="62" rx="10" fill="url(#p-arcos)"/>
-          <rect x="62" y="66" width="116" height="10" fill="#F7F3EC"/>
-          <text x="120" y="96" text-anchor="middle" font-family="Nunito" font-weight="800" font-size="14" fill="#3F5664">chá do tito</text>
-          <text x="120" y="114" text-anchor="middle" font-family="Nunito" font-size="8" fill="#5C6B73">ele está chegando</text>
-          <text x="120" y="126" text-anchor="middle" font-family="Nunito" font-size="8" fill="#5C6B73">venha celebrar com a gente</text>
-          <circle cx="120" cy="146" r="6" fill="#B58863"/>
-        </svg></div>
-        <figcaption><b>Convite do chá de bebê</b>Faixa com o padrão Arcos e título em Nunito ExtraBold. Versão impressa e digital.</figcaption>
-      </figure>
+      <figure><div class="scene"><svg viewBox="0 0 300 220">
+        <ellipse cx="150" cy="204" rx="120" ry="8" fill="#E9DCC9"/>
+        <path d="M56 104L68 26H232L244 104Z" fill="#A9C1AE" stroke="#94AE9A" stroke-width="2" stroke-linejoin="round"/>
+        <use href="#dog-line" x="122" y="40" width="56" height="50" style="color:#FFFDF8"/>
+        <path d="M40 132L56 104H244L260 132Z" fill="url(#p-seda)" stroke="#E6DCCD" stroke-width="1.5"/>
+        <rect x="128" y="108" width="44" height="22" rx="3" fill="#FFFDF8" stroke="#E6DCCD" transform="rotate(-6 150 119)"/>
+        <use href="#wm" x="137" y="110" width="26" height="15" style="color:#6B574D" transform="rotate(-6 150 119)"/>
+        <rect x="40" y="132" width="220" height="68" fill="#FFFDF8" stroke="#E6DCCD" stroke-width="1.5"/>
+        <use href="#rainbow" x="206" y="148" width="36" height="22"/><use href="#dog" x="52" y="156" width="34" height="31"/><use href="#star" x="186" y="164" width="22" height="22"/>
+        <text x="150" y="182" text-anchor="middle" font-family="Nunito" font-weight="700" font-size="9" fill="#7D6E66">feito com amor para o tito</text>
+        <use href="#sun" x="248" y="20" width="36" height="36"/><use href="#spark" x="20" y="40" width="16" height="16"/>
+      </svg></div><figcaption><b>Caixa de boas-vindas</b>Kit da maternidade: tampa sálvia com o mascote em traço branco, papel de seda estampado e cartãozinho.</figcaption></figure>
+
+      <figure><div class="scene"><svg viewBox="0 0 300 220">
+        <g transform="rotate(-3 100 130)">
+          <path d="M100 52C96 30 104 16 98 4" fill="none" stroke="#4A3D37" stroke-width="1.5"/>
+          <rect x="60" y="70" width="80" height="128" rx="8" fill="#B9CDDD"/>
+          <use href="#dog" x="52" y="34" width="96" height="86"/>
+          <use href="#wm" x="72" y="140" width="56" height="30" style="color:#FFFDF8;--heart:#FFFDF8"/>
+        </g>
+        <g transform="rotate(4 200 130)">
+          <path d="M200 52C204 30 196 16 202 4" fill="none" stroke="#4A3D37" stroke-width="1.5"/>
+          <rect x="160" y="70" width="80" height="128" rx="8" fill="#A9C1AE"/>
+          <use href="#dog-wink" x="152" y="34" width="96" height="86"/>
+          <use href="#wm" x="172" y="140" width="56" height="30" style="color:#FFFDF8;--heart:#FFFDF8"/>
+        </g>
+        <use href="#star" x="264" y="160" width="26" height="26"/><use href="#tulip" x="16" y="170" width="16" height="21"/>
+      </svg></div><figcaption><b>Tags de lembrancinha</b>A carinha do mascote recortada no topo da tag. Uma azul e uma sálvia, com cordão de algodão.</figcaption></figure>
+
+      <figure><div class="scene"><svg viewBox="0 0 300 220">
+        <ellipse cx="150" cy="206" rx="110" ry="7" fill="#E9DCC9"/>
+        <path d="M230 62L256 72L262 194L240 202Z" fill="#EFE7DA" stroke="#E2D5C4" stroke-width="1.5" stroke-linejoin="round"/>
+        <path d="M70 62H230L240 202H60Z" fill="#FFFDF8" stroke="#E2D5C4" stroke-width="1.5" stroke-linejoin="round"/>
+        <g clip-path="url(#bagclip)"><use href="#dog" x="128" y="112" width="140" height="126"/></g>
+        <path d="M112 62C112 16 188 16 188 62" fill="none" stroke="#A9C1AE" stroke-width="7" stroke-linecap="round"/>
+        <use href="#wm" x="80" y="74" width="62" height="34" style="color:#8FAFC8"/>
+        <text x="84" y="120" font-family="Nunito" font-weight="700" font-size="8" fill="#B8A49A">obrigado por esperar comigo</text>
+        <use href="#cloud" x="10" y="14" width="50" height="33"/><use href="#mobile" x="248" y="6" width="44" height="41"/>
+      </svg></div><figcaption><b>Sacola de lembrancinha</b>Papel off-white, alça de fita sálvia e o mascote espiando pela lateral.</figcaption></figure>
+
+      <figure><div class="scene"><svg viewBox="0 0 300 220">
+        <g style="filter:drop-shadow(0 3px 4px rgba(107,87,77,.18))">
+          <circle cx="96" cy="104" r="58" fill="#FFFDF8"/><circle cx="96" cy="104" r="52" fill="#E6EEF4"/><use href="#dog" x="52" y="64" width="88" height="79"/>
+          <circle cx="204" cy="68" r="42" fill="#FFFDF8"/><circle cx="204" cy="68" r="37" fill="#F4ECDF"/><use href="#sun" x="172" y="36" width="64" height="64"/>
+          <circle cx="206" cy="164" r="38" fill="#FFFDF8"/><circle cx="206" cy="164" r="33" fill="#DDE8DF"/><use href="#star" x="178" y="136" width="56" height="56"/>
+        </g>
+        <use href="#spark" x="264" y="114" width="18" height="18"/><use href="#heart" x="34" y="176" width="16" height="16" style="color:#B9CDDD"/>
+      </svg></div><figcaption><b>Adesivos e lacres</b>Círculos com borda branca para fechar sacolinhas, envelopes e potinhos de doce.</figcaption></figure>
+
+      <figure><div class="scene"><svg viewBox="0 0 300 220">
+        <rect x="80" y="14" width="140" height="196" rx="10" fill="#FFFDF8" stroke="#E6DCCD"/>
+        <rect x="80" y="14" width="140" height="58" rx="10" fill="url(#p-estrelas)"/><rect x="80" y="62" width="140" height="10" fill="#FFFDF8"/>
+        <use href="#dogfull" x="124" y="40" width="52" height="68"/>
+        <text x="150" y="128" text-anchor="middle" font-family="Nunito" font-weight="800" font-size="15" fill="#4A3D37">chá do tito</text>
+        <text x="150" y="146" text-anchor="middle" font-family="Nunito" font-size="8.5" fill="#7D6E66">ele está chegando!</text>
+        <text x="150" y="158" text-anchor="middle" font-family="Nunito" font-size="8.5" fill="#7D6E66">venha celebrar com a gente</text>
+        <use href="#rainbow" x="132" y="170" width="36" height="22"/>
+        <use href="#cloud" x="222" y="120" width="60" height="40"/><use href="#star" x="22" y="48" width="34" height="34"/>
+      </svg></div><figcaption><b>Convite do chá de bebê</b>Topo com estampa de estrelinhas, mascote de corpo inteiro e texto em Nunito.</figcaption></figure>
+
+      <figure><div class="scene"><svg viewBox="0 0 300 220">
+        <path d="M150 0V22" stroke="#A9C1AE" stroke-width="3"/>
+        <g id="doorpetals"></g>
+        <circle cx="150" cy="112" r="78" fill="#FFFDF8"/>
+        <use href="#dogfull" x="118" y="46" width="64" height="84"/>
+        <use href="#wm" x="112" y="132" width="76" height="41" style="color:#6B574D"/>
+        <text x="150" y="182" text-anchor="middle" font-family="Nunito" font-weight="700" font-size="9" fill="#7D6E66">seja bem-vindo</text>
+      </svg></div><figcaption><b>Enfeite da porta da maternidade</b>Mandala de pétalas em feltro ou MDF com o mascote e o nome. Data e peso podem ir no verso.</figcaption></figure>
+
+      <figure><div class="scene"><svg viewBox="0 0 300 220">
+        <rect x="150" y="40" width="130" height="150" rx="10" fill="url(#p-nuvens)" transform="rotate(5 215 115)"/>
+        <path d="M60 26Q90 40 120 26L152 42L142 70L128 64V152Q128 180 106 190H74Q52 180 52 152V64L38 70L28 42Z" fill="url(#p-seda)" stroke="#D9CBB8" stroke-width="1.5" stroke-linejoin="round"/>
+        <path d="M60 26Q90 40 120 26" fill="none" stroke="#A9C1AE" stroke-width="4" stroke-linecap="round"/>
+        <use href="#star" x="18" y="166" width="30" height="30"/>
+      </svg></div><figcaption><b>Body e manta</b>Body com a estampa Papel de seda e manta com a estampa Nuvem e lua.</figcaption></figure>
+
+      <figure><div class="scene"><svg viewBox="0 0 300 220">
+        <rect x="50" y="76" width="200" height="66" rx="4" fill="#E9DCC9"/>
+        <path d="M50 76H38l10 33-10 33h12z" fill="#DCCBB3"/>
+        <rect x="58" y="82" width="184" height="54" rx="3" fill="none" stroke="#FFFDF8" stroke-width="1.2" stroke-dasharray="3 2.5"/>
+        <use href="#seal" x="74" y="88" width="42" height="42" style="color:#FFFDF8"/>
+        <use href="#wm" x="128" y="88" width="80" height="43" style="color:#6B574D"/>
+        <use href="#paw" x="228" y="40" width="22" height="22" style="color:#B9CDDD"/><use href="#tulip" x="40" y="160" width="18" height="24"/><use href="#arc" x="240" y="170" width="28" height="15"/>
+      </svg></div><figcaption><b>Etiqueta de enxoval</b>Etiqueta tecida em areia para identificar roupas, mantas e a bolsa da maternidade.</figcaption></figure>
     </div>
   </div>
 </section>
 
 <section id="uso" class="band">
   <div class="in">
-    <h2>Regras de uso para manter a marca íntegra.</h2>
-    <div class="scroll">
-      <table class="stack">
-        <thead><tr><th>Versão</th><th>Mínimo impresso</th><th>Mínimo digital</th><th>Melhor uso</th></tr></thead>
-        <tbody>
-          <tr><td>Logotipo principal</td><td>30 mm de largura</td><td>120 px</td><td>Convites, embalagens, site</td></tr>
-          <tr><td>Logotipo nominal</td><td>20 mm</td><td>80 px</td><td>Rótulos, cabeçalhos</td></tr>
-          <tr><td>Monograma</td><td>12 mm de altura</td><td>32 px</td><td>Bordados, lacres, enxoval</td></tr>
-          <tr><td>Símbolo</td><td>8 mm</td><td>24 px</td><td>Estampas, carimbos, ícone</td></tr>
-          <tr><td>Versão reduzida</td><td>6 mm</td><td>16 px</td><td>Etiquetas, favicon, botões</td></tr>
-        </tbody>
-      </table>
-    </div>
-    <h3 style="margin-top:40px">Não faça</h3>
+    <h2>Regras de uso para o mascote continuar fofo.</h2>
+    <div class="scroll"><table class="stack">
+      <thead><tr><th>Versão</th><th>Mínimo impresso</th><th>Mínimo digital</th><th>Melhor uso</th></tr></thead>
+      <tbody>
+        <tr><td>Logotipo principal</td><td>25 mm de altura</td><td>100 px</td><td>Caixas, convites, porta</td></tr>
+        <tr><td>Versão horizontal</td><td>30 mm de largura</td><td>120 px</td><td>Etiquetas, faixas</td></tr>
+        <tr><td>Nome manuscrito</td><td>15 mm</td><td>64 px</td><td>Tags, carimbos</td></tr>
+        <tr><td>Símbolo e monograma</td><td>10 mm</td><td>32 px</td><td>Bordados, adesivos</td></tr>
+        <tr><td>Versão reduzida</td><td>8 mm</td><td>20 px</td><td>Etiquetas pequenas, favicon</td></tr>
+      </tbody>
+    </table></div>
+    <h3 style="margin-top:36px">Não faça</h3>
     <div class="rules">
-      <figure><div class="stage"><svg viewBox="0 0 262 124" style="transform:scaleX(1.5)"><use href="#wm"/></svg></div><figcaption><span class="no">Não distorça.</span> Redimensione sempre na proporção.</figcaption></figure>
-      <figure><div class="stage"><svg viewBox="0 0 262 124" style="color:#E0457B;--dot:#F5B800"><use href="#wm"/></svg></div><figcaption><span class="no">Não use cores fora da paleta</span> nem tons saturados.</figcaption></figure>
-      <figure><div class="stage"><svg viewBox="0 0 262 124" style="filter:drop-shadow(6px 6px 3px rgba(0,0,0,.45))"><use href="#wm"/></svg></div><figcaption><span class="no">Não aplique sombras,</span> brilhos ou contornos.</figcaption></figure>
-      <figure><div class="stage" style="background:#7D93A1"><svg viewBox="0 0 262 124" style="color:#A3B19B"><use href="#wm"/></svg></div><figcaption><span class="no">Não use sobre fundo sem contraste.</span> Prefira as combinações aprovadas.</figcaption></figure>
+      <figure><div class="stage"><svg viewBox="0 0 200 180" style="transform:scaleX(1.45)"><use href="#dog"/></svg></div><figcaption><span class="no">Não distorça o mascote.</span> Redimensione sempre na proporção.</figcaption></figure>
+      <figure><div class="stage" style="background:#1E5BD8"><svg viewBox="0 0 232 124" style="color:#FFE500;--heart:#FF2D6F"><use href="#wm"/></svg></div><figcaption><span class="no">Não use cores fortes</span> nem fundos saturados.</figcaption></figure>
+      <figure><div class="stage"><svg viewBox="0 0 232 124" style="color:#6B574D;filter:drop-shadow(5px 5px 2px rgba(0,0,0,.5))"><use href="#wm"/></svg></div><figcaption><span class="no">Não aplique sombras</span>, brilhos ou contornos.</figcaption></figure>
+      <figure><div class="stage"><span style="font:italic 52px Georgia,serif;color:#6B574D">Tito</span></div><figcaption><span class="no">Não digite o nome</span> com outra fonte no lugar do manuscrito.</figcaption></figure>
     </div>
   </div>
 </section>
 
-<footer class="band">
+<footer class="band" style="padding-block:28px">
   <div class="in">
-    <svg viewBox="0 0 400 124" aria-label="Tito"><use href="#lock"/></svg>
-    <p>Manual de identidade visual · versão 1 · dezembro de 2026</p>
+    <svg viewBox="0 0 400 140" style="width:200px;color:#4A3D37" aria-label="Tito"><use href="#lockh"/></svg>
+    <p>Identidade visual do Tito · versão 3 · dezembro de 2026</p>
   </div>
 </footer>
 
 <script>
 {
-const sw=[
- ['Fiorde','#3F5664','63 86 100','C68 M41 Y29 K22','Azul acinzentado profundo. Cor-assinatura: proteção, calma e elegância.'],
- ['Névoa','#7D93A1','125 147 161','C51 M29 Y26 K5','Azul acinzentado claro. Apoio em ícones e estampas.'],
- ['Linho','#F7F3EC','247 243 236','C2 M3 Y7 K0','Off-white quente. O fundo e o respiro da marca.'],
- ['Areia','#E3D5BE','227 213 190','C10 M14 Y26 K0','Bege natural. Aconchego, papel e tecido cru.'],
- ['Sálvia','#A3B19B','163 177 155','C37 M19 Y38 K3','Verde suave. Natureza e crescimento.'],
- ['Caramelo','#B58863','181 136 99','C24 M45 Y63 K10','Marrom claro. O ponto de afeto, só em detalhes.']
-];
-document.getElementById('swatches').innerHTML=sw.map(([n,h,r,c,d])=>`<div class="sw"><i style="background:${h}${h==='#F7F3EC'?';box-shadow:inset 0 0 0 1px #E2DACB':''}"></i><div><b>${n}</b><code>${h} · RGB ${r}</code><code>${c} (aprox.)</code><p class="sm" style="margin:8px 0 0">${d}</p></div></div>`).join('');
+const ring=(id,n,R,r,cx,cy)=>{const g=document.getElementById(id);let h='';for(let i=0;i<n;i++){const a=i*2*Math.PI/n;h+=`<circle cx="${(cx+R*Math.cos(a)).toFixed(1)}" cy="${(cy+R*Math.sin(a)).toFixed(1)}" r="${r}"/>`}g.innerHTML=h};
+ring('petals',12,32,10,50,50);ring('scal',14,46,12,60,60);
+const dp=document.getElementById('doorpetals');let h='';for(let i=0;i<16;i++){const a=i*Math.PI/8;h+=`<circle cx="${(150+82*Math.cos(a)).toFixed(1)}" cy="${(112+82*Math.sin(a)).toFixed(1)}" r="20" fill="${i%2?'#B9CDDD':'#E9DCC9'}"/>`}dp.innerHTML=h;
 
-const cb=[['#3F5664','#F7F3EC','#B58863','Fiorde + linho'],['#F7F3EC','#3F5664','#B58863','Linho + fiorde'],['#E3D5BE','#3F5664','#B58863','Areia + fiorde'],['#A3B19B','#F7F3EC','#3F5664','Sálvia + linho'],['#B58863','#F7F3EC','#3F5664','Caramelo + linho']];
-document.getElementById('combos').innerHTML=cb.map(([b,f,d,n])=>`<div style="background:${b};color:${f}"><svg viewBox="0 0 100 120" style="color:${f};--dot:${d}"><use href="#sym"/></svg>${n}</div>`).join('');
+const sw=[['Creme','#FBF6EC','251 246 236','Fundo de tudo, como papel de algodão.'],['Sálvia','#A9C1AE','169 193 174','Cor principal, calma e natural.'],['Azul bebê','#B9CDDD','185 205 221','Cor principal, céu e tranquilidade.'],['Areia','#E9DCC9','233 220 201','Apoio neutro, tecido cru.'],['Manteiga','#F5E1A4','245 225 164','Estrelas, sol e luzinhas.'],['Caramelo','#D4A373','212 163 115','A pelagem do mascote.'],['Marrom suave','#6B574D','107 87 77','Traços e textos, no lugar do preto.']];
+document.getElementById('swatches').innerHTML=sw.map(([n,x,r,d])=>`<div class="sw"><i style="background:${x};box-shadow:inset 0 -1px 0 #EFE6D8"></i><div><b>${n}</b><code>${x}</code><code>RGB ${r}</code><p class="sm" style="margin-top:6px">${d}</p></div></div>`).join('');
 
-const pats=[['p-abraco','Abraço','O símbolo em miniatura, em linhas alternadas. A estampa principal da marca.'],['p-arcos','Arcos','Arcos concêntricos em sálvia, areia e névoa. Lembra janelas e arco-íris.'],['p-ceu','Céu do Tito','Lua, estrelas e nuvens sobre fiorde. Para pijamas, mantas e hora de dormir.'],['p-pontos','Pontos de afeto','Poá bicolor sobre areia. Discreto, combina com todas as outras estampas.'],['p-listras','Listras de linho','Listras sálvia com fio névoa. Base para lençóis, bodies e forros.'],['p-folhas','Folhas','Folhas em traço sobre sálvia, com pontos de cor. Para o verão e o jardim.']];
-document.getElementById('patterns').innerHTML=pats.map(([id,n,d])=>`<div class="pat"><svg viewBox="0 0 240 240" role="img" aria-label="Padrão ${n}"><rect width="240" height="240" fill="url(#${id})"/></svg><div><b>${n}</b><p class="sm" style="margin:4px 0 0">${d}</p></div></div>`).join('');
+const ic=[['sun','Sol','0 0 100 100'],['cloud','Nuvem','0 0 120 80'],['star','Estrela','0 0 100 100'],['moon','Lua','0 0 100 100'],['rainbow','Arco-íris','0 0 100 62'],['mobile','Móbile','0 0 120 112'],['tulip','Tulipa','0 0 40 52'],['spark','Brilho','0 0 40 40'],['paw','Patinha','0 0 40 40','#D9AE7E'],['bone','Ossinho','0 0 48 24','#E9C49A'],['heart','Coração','0 0 40 40','#B9CDDD'],['arc','Sorriso','0 0 30 16']];
+document.getElementById('icons').innerHTML=ic.map(([id,n,vb,c])=>`<figure><svg viewBox="${vb}" style="color:${c||'inherit'}" aria-hidden="true"><use href="#${id}"/></svg>${n}</figure>`).join('');
 
-const ic=[
- ['Sol','<circle cx="12" cy="12" r="4"/><path d="M12 2.5V5M12 19v2.5M2.5 12H5M19 12h2.5M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8"/>'],
- ['Lua','<path d="M19 14.5A7.5 7.5 0 1 1 9.5 5a6 6 0 0 0 9.5 9.5z"/>'],
- ['Estrela','<path d="M12 3.5l2.4 5.2 5.6.6-4.2 3.8 1.2 5.5L12 15.8l-5 2.8 1.2-5.5L4 9.3l5.6-.6z"/>'],
- ['Nuvem','<path d="M7 18h10a4 4 0 0 0 .6-7.95A5.5 5.5 0 0 0 7 9.5 4.25 4.25 0 0 0 7 18z"/>'],
- ['Coração','<path d="M12 20s-7.5-4.6-7.5-10A4.2 4.2 0 0 1 12 7.6 4.2 4.2 0 0 1 19.5 10c0 5.4-7.5 10-7.5 10z"/>'],
- ['Casa','<path d="M4 11l8-6.5 8 6.5M6 9.5V20h12V9.5M10 20v-5h4v5"/>'],
- ['Barquinho','<path d="M3.5 15h17l-2.5 4.5h-12zM12 15V4l6 9h-6"/>'],
- ['Folha','<path d="M5 19c0-8 5.5-13 14-14-1 8.5-6 14-14 14zM5 19l8-8"/>'],
- ['Balão','<path d="M12 3.5c3 0 5.5 2.9 5.5 6.5 0 4-3 6.5-5.5 6.5S6.5 14 6.5 10c0-3.6 2.5-6.5 5.5-6.5zM12 16.5v1.5M12 18c0 1.5-1.2 2-1.2 3"/>'],
- ['Ursinho','<circle cx="12" cy="13.5" r="6.5"/><circle cx="6.8" cy="7.6" r="2.2"/><circle cx="17.2" cy="7.6" r="2.2"/><circle cx="12" cy="15" r="1" fill="currentColor"/>'],
- ['Abraço','<path d="M5 10q7 4 14 0M12 12v8.5"/><circle cx="12" cy="5.5" r="2.2" fill="#B58863" stroke="none"/>'],
- ['Presente','<rect x="4.5" y="9" width="15" height="11" rx="1.5"/><path d="M3.5 9h17M12 9v11M12 9c-1-3-5-4.5-5-2s5 2 5 2c1-3 5-4.5 5-2s-5 2-5 2"/>']
-];
-document.getElementById('icons').innerHTML=ic.map(([n,p])=>`<figure><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${p}</svg>${n}</figure>`).join('');
-
-const tee='M70 22Q100 38 130 22L172 42L160 80L140 72V184H60V72L40 80L28 42Z';
-const body='M74 20Q100 34 126 20L162 38L152 66L136 60V146Q136 176 114 186H86Q64 176 64 146V60L48 66L38 38Z';
-const bag='M58 70H142L150 186H50Z';
-const wear=[
- [tee,'p-abraco','Camiseta Abraço','Estampa corrida em algodão orgânico cru.'],
- [body,'p-ceu','Body Céu do Tito','Pijama e body para a hora de dormir.'],
- [body,'p-listras','Body Listras + aplique','Listras com o símbolo bordado no peito.',1],
- [bag,'p-arcos','Bolsa e mochilinha','Arcos em lona; alça em fiorde.',2]
-];
-document.getElementById('wear').innerHTML=wear.map(([d,p,n,t,x])=>`<figure><svg viewBox="0 0 200 200" role="img" aria-label="${n}">
-<path d="${d}" fill="url(#${p})" stroke="#3F5664" stroke-width="1.4" stroke-linejoin="round"/>
-${x===1?'<g style="color:#3F5664"><use href="#sym" x="88" y="78" width="24" height="29"/></g>':''}
-${x===2?'<path d="M76 70V52a24 24 0 0 1 48 0v18" fill="none" stroke="#3F5664" stroke-width="7" stroke-linecap="round"/><g style="color:#3F5664"><use href="#seal" x="88" y="150" width="24" height="24"/></g>':''}
-${x?'':'<path d="'+(d===tee?'M70 22Q100 38 130 22':'M74 20Q100 34 126 20')+'" fill="none" stroke="#B58863" stroke-width="3"/>'}
-</svg><figcaption><b>${n}</b>${t}</figcaption></figure>`).join('');
+const pats=[['p-seda','Papel de seda','Mascote, arco-íris, estrelas e patinhas espalhados. A estampa principal: papel de presente, forro de caixa, body.'],['p-estrelas','Estrelinhas','Estrelas manteiga e brancas sobre sálvia. Para mantas, convites e lençóis.'],['p-patinhas','Patinhas','Patinhas e ossinhos sobre azul. Para lembrancinhas e babadores.'],['p-nuvens','Nuvem e lua','Nuvens sorridentes e luas sobre areia. Para pijamas e hora de dormir.'],['p-listras','Listras com coração','Listras areia com coraçõezinhos. Base discreta para combinar.'],['p-xadrez','Xadrez sálvia','Xadrez suave para fitas, laços e forros.']];
+document.getElementById('patterns').innerHTML=pats.map(([id,n,d])=>`<div class="pat"><svg viewBox="0 0 280 280" role="img" aria-label="Estampa ${n}"><rect width="280" height="280" fill="url(#${id})"/></svg><div><h3>${n}</h3><p class="sm">${d}</p></div></div>`).join('');
 }
 </script>
 </body>
